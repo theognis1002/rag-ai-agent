@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+.Python
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDEs and tooling
+.idea/
+.vscode/
+
+# Local data/artifacts
+storage/
+data/processed/
+configs/settings.yaml
+configs/logging.yaml
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+[project]
+name = "local-rag-agent"
+version = "0.1.0"
+description = "Local retrieval-augmented generation agent with Ollama and Chroma"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain",
+    "langchain-ollama",
+    "langchain-chroma",
+    "pandas",
+    "pypdf",
+    "pyyaml",
+]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

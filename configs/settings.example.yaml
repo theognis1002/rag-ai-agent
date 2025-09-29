@@ -1,0 +1,11 @@
+# Copy this file to configs/settings.yaml to override defaults.
+data_source_dir: data/source
+data_processed_dir: data/processed
+persist_directory: storage/chroma
+collection_name: restaurant_reviews
+embedding_model: mxbai-embed-large
+llm_model: llama3.2
+retrieval_k: 5
+chunk_size: 800
+chunk_overlap: 100
+log_level: INFO
